@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realtime Weather App</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Weather</h1>
+      <div class="search-box">
+        <input type="text" id="city_input" placeholder="Enter city name">
+        <button id="searchBtn" aria-label="Search city"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button id="locationBtn" aria-label="Use current location"><i class="fa-solid fa-location-dot"></i></button>
+      </div>
+    </header>
+
+    <section class="weather-data">
+      <section class="weather-left">
+        <article class="card current-weather"></article>
+
+        <article class="card forecast-card">
+          <div class="card-head">
+            <p>5 Days Forecast</p>
+          </div>
+          <div class="days-forecast"></div>
+        </article>
+      </section>
+
+      <section class="weather-right">
+        <article class="card highlights-card">
+          <div class="card-head">
+            <p>Today Highlights</p>
+          </div>
+
+          <div class="highlights-grid">
+            <section class="card mini-highlight" id="aqi-card"></section>
+            <section class="card mini-highlight" id="sunrise-card"></section>
+
+            <section class="card mini-highlight">
+              <p>Humidity</p>
+              <h2 id="humidityval">--</h2>
+            </section>
+
+            <section class="card mini-highlight">
+              <p>Pressure</p>
+              <h2 id="pressureval">--</h2>
+            </section>
+
+            <section class="card mini-highlight">
+              <p>Visibility</p>
+              <h2 id="visibilityval">--</h2>
+            </section>
+
+            <section class="card mini-highlight">
+              <p>Wind Speed</p>
+              <h2 id="windval">--</h2>
+            </section>
+
+            <section class="card mini-highlight">
+              <p>Feels Like</p>
+              <h2 id="feelslikeval">--</h2>
+            </section>
+          </div>
+        </article>
+
+        <article class="card hourly-wrapper">
+          <div class="card-head">
+            <p>Today At</p>
+          </div>
+          <div class="hourly-forecast"></div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
